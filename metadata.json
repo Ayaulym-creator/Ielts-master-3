@@ -1,0 +1,6 @@
+{
+  "name": "BandCraft — IELTS Preparation Platform",
+  "description": "Comprehensive IELTS Academic & General Training preparation platform with interactive Listening, Reading, Writing, Speaking, 720+ Vocabulary words, Grammar lessons, Mock Tests, and a personal Learning Dashboard.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
